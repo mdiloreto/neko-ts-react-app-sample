@@ -43,7 +43,7 @@
     "storybook": "^7.3.2",
     "terser": "^5.19.2",
     "typescript": "^5.0.2",
-    "vite": "^4.4.5",
+    "vite": "^6.4.6",
     "vite-plugin-dts": "^3.5.2"
   },
   "resolutions": {
